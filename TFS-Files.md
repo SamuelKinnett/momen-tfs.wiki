@@ -1,4 +1,5 @@
 [[assetts/img/tfs-diagram.png]]  
+
 TFS files are formed of three main components:
 * The header (8 bytes)
 * CLUT Data (an arbitrary number of 512 byte chunks)
