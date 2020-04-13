@@ -17,7 +17,7 @@ The header forms the first 8 bytes of the file. I don't understand some of the f
 
 ## CLUT Data
 
-Immediately following the header is the CLUT (Colour LookUp Table) data. Based on the palette count provided in the header, this section will consist of 1 to many 512 byte chunks that each describe a palette. Each palette contains 256 colours, each of which are defined by two bytes that give a 15 bit colour with 5 pixels for red, green and blue.
+Immediately following the header is the CLUT (Colour LookUp Table) data. Based on the palette count provided in the header, this section will consist of 1 to many 512 byte chunks that each describe a palette. Each palette contains 256 colours which are defined by two bytes. Colours are 15 bit with 5 bits for red, green and blue. The most significant bit is not used.
 
 ## Tile Data
 
